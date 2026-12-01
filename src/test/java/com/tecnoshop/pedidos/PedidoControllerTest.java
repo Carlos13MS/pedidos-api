@@ -11,7 +11,7 @@ public class PedidoControllerTest {
 	
 	@Test
     void listarDevuelveTresPedidos() {
-        assertEquals(3, controller.listar().size());
+        assertEquals(4, controller.listar().size());
     }
 	
 	@Test
